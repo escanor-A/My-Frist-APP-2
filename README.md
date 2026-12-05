@@ -1,18 +1,36 @@
-## Getting Started
+# My First App 2
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A small Python practice project from my first networking course.
 
-## Folder Structure
+It is a socket demo: a server listens on port 7000, a client connects to it, sends a message, and prints the reply.
 
-The workspace contains two folders by default, where:
+## What it does
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- `src/Abdelrahman/server.py` starts a TCP server on `localhost:7000`, accepts one connection, prints what the client sent, and answers `Message received!`.
+- `src/Abdelrahman/client.py` connects to that server, sends a short text message, and prints the server's answer.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## How to run
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+You need Python 3. Open two terminals.
 
-## Dependency Management
+Terminal 1:
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+```
+cd src/Abdelrahman
+python server.py
+```
+
+Terminal 2:
+
+```
+cd src/Abdelrahman
+python client.py
+```
+
+The server prints the client's message, and the client prints `Server replied: Message received!`.
+
+## What I was learning
+
+How TCP sockets work in Python: binding a port, listening for a connection, accepting it, and sending and receiving bytes between two programs.
+
+This is a course exercise, not a finished application. The `.vscode/` folder, the `bin/` folder and the original README came with the editor's project template and are leftovers.
